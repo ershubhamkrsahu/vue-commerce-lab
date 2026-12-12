@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # VueCommerceLab
 
 ## Project Overview 🚀
@@ -334,7 +336,7 @@ npm run format && composer run lint
 
 ## Storybook
 
-> View Storybook: <https://ershubhamkrsahu.github.io/vue-commerce-lab/> 👀
+> Run Storybook locally: `npm run storybook` 👀
 
 This application is equipped with [Storybook](https://storybook.js.org/) for developing UI components in isolation. Stories must be written in [CSF](https://storybook.js.org/docs/api/csf), placed next to the component in the `resources/js/Components` directory. Stories must be named `ComponentName.stories.ts`:
 
