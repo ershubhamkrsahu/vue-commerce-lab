@@ -120,7 +120,7 @@ Models are responsible for managing the data of the application. They receive in
 
 ### Views
 
-This application uses Vue and Inertia, so the views are in the `resources/js/pages` directory and routed via the [web.php](https://github.com/gregrickaby/vue-commerce-lab/blob/main/routes/web.php) file.
+This application uses Vue and Inertia, so the views are in the `resources/js/pages` directory and routed via the [web.php](https://github.com/ershubhamkrsahu/vue-commerce-lab/blob/main/routes/web.php) file.
 
 Views are responsible for displaying the data to the user. They receive data from the controller, then render it to the browser.
 
@@ -300,7 +300,7 @@ describe('ApplicationLogo', () => {
 
 ### Github Actions
 
-Github Actions will also [run the tests](https://github.com/gregrickaby/vue-commerce-lab/actions) on every PR to the `main` branch.
+Github Actions will also [run the tests](https://github.com/ershubhamkrsahu/vue-commerce-lab/actions) on every PR to the `main` branch.
 
 ---
 
@@ -322,7 +322,7 @@ This application is equipped with [Stylelint](https://stylelint.io/) and the [Pr
 
 ### Prettier and Pint
 
-Automatic formatting for both JavaScript and PHP files is configured for `on_save`. Please see the VSCode settings and extension [configs](https://github.com/gregrickaby/vue-commerce-lab/tree/main/.vscode) for more information.
+Automatic formatting for both JavaScript and PHP files is configured for `on_save`. Please see the VSCode settings and extension [configs](https://github.com/ershubhamkrsahu/vue-commerce-lab/tree/main/.vscode) for more information.
 
 Manually run Prettier and Pint with:
 
@@ -334,7 +334,7 @@ npm run format && composer run lint
 
 ## Storybook
 
-> View Storybook: <https://gregrickaby.github.io/vue-commerce-lab/> 👀
+> View Storybook: <https://ershubhamkrsahu.github.io/vue-commerce-lab/> 👀
 
 This application is equipped with [Storybook](https://storybook.js.org/) for developing UI components in isolation. Stories must be written in [CSF](https://storybook.js.org/docs/api/csf), placed next to the component in the `resources/js/Components` directory. Stories must be named `ComponentName.stories.ts`:
 
