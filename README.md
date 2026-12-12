@@ -48,7 +48,7 @@ This project serves as a comprehensive example for anyone interested in developi
 Clone the repository (into your Valet sites directory):
 
 ```bash
-git clone git@github.com:gregrickaby/vue-commerce-lab.git
+git clone git@github.com:ershubhamkrsahu/vue-commerce-lab.git
 ```
 
 Install dependencies:
